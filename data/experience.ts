@@ -18,6 +18,24 @@ export const EXPERIENCE: Experience[] = [
     tools: ["Next.js", "React", "TypeScript", "PostgreSQL", "Docker"],
   },
   {
+    id: "sterling",
+    role: "Software Engineer",
+    company: "Sterling Software Solutions",
+    location: "Chicago, USA",
+    startDate: "2026-10",
+    endDate: "Present",
+    summary:
+      "Validated local onboarding workflows, permissions, and tenant isolation; identified a Supabase Auth redirect and callback issue affecting invitation password setup. Reviewed codebases for reliability gaps and alerting limitations. Identified potential client-side secret exposure risks and recommended secure backend proxying approaches. Documented investigation findings and actionable recommendations.",
+    achievements: [
+      "Validated onboarding workflows and tenant isolation for multi-tenant applications",
+      "Identified Supabase Auth redirect/callback issue impacting invitation password flow",
+      "Assessed codebases for reliability gaps and alerting limitations",
+      "Recommended secure backend proxying to mitigate client-side secret exposure",
+      "Documented investigation findings and remediation recommendations",
+    ],
+    tools: ["Supabase", "Next.js", "React", "TypeScript", "GitHub"],
+  },
+  {
     id: "docstrack-intern",
     role: "Web Developer Intern",
     company: "Bakawan Data Analytics, Inc.",
